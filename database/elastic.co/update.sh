@@ -1,5 +1,5 @@
 #!/bin/bash
-VERSION=3.3.1
+VERSION=3.6.0
 rm -rf manifests/upstream
 mkdir -p manifests/upstream
 curl -L https://download.elastic.co/downloads/eck/$VERSION/crds.yaml > manifests/upstream/crds.yaml
